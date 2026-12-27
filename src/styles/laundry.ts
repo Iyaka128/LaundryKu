@@ -1,91 +1,20 @@
 import { StyleSheet } from "react-native";
 
 export const laundryStyles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#F4F7FB",
-  },
-  content: {
-    padding: 20,
-    paddingBottom: 40,
-  },
-  title: {
-    fontSize: 30,
-    fontWeight: "bold",
-    color: "#17324D",
-  },
-  subtitle: {
-    color: "#64748B",
-    fontSize: 15,
-    marginTop: 6,
-    marginBottom: 22,
-  },
-  summary: {
-    backgroundColor: "#DBEAFE",
-    padding: 18,
-    borderRadius: 16,
-    marginBottom: 22,
-  },
-  summaryLabel: {
-    color: "#1D4ED8",
-    fontSize: 14,
-  },
-  summaryNumber: {
-    color: "#1D4ED8",
-    fontSize: 28,
-    fontWeight: "bold",
-    marginTop: 4,
-  },
-  sectionTitle: {
-    fontSize: 20,
-    fontWeight: "bold",
-    color: "#17324D",
-    marginBottom: 12,
-  },
-  card: {
-    backgroundColor: "#FFFFFF",
-    padding: 16,
-    borderRadius: 14,
-    marginBottom: 12,
-    borderWidth: 1,
-    borderColor: "#E2E8F0",
-  },
-  itemName: {
-    fontSize: 18,
-    fontWeight: "bold",
-    color: "#17324D",
-  },
-  quantity: {
-    color: "#64748B",
-    marginTop: 6,
-    marginBottom: 12,
-  },
-  button: {
-    backgroundColor: "#2563EB",
-    padding: 14,
-    borderRadius: 10,
-    alignItems: "center",
-    marginTop: 10,
-  },
-  buttonText: {
-    color: "#FFFFFF",
-    fontWeight: "bold",
-  },
-  secondaryButton: {
-    backgroundColor: "#E2E8F0",
-    padding: 14,
-    borderRadius: 10,
-    alignItems: "center",
-    marginTop: 10,
-  },
-  secondaryButtonText: {
-    color: "#17324D",
-    fontWeight: "bold",
-  },
-  detailCard: {
-    backgroundColor: "#FFFFFF",
-    borderRadius: 16,
-    padding: 20,
-    marginTop: 12,
-  },
+  container: { flex: 1, backgroundColor: "#F5F8FC" },
+  content: { paddingHorizontal: 20, paddingTop: 22, paddingBottom: 40 },
+  title: { fontSize: 30, fontWeight: "800", color: "#102A43", letterSpacing: -0.7 },
+  subtitle: { color: "#718096", fontSize: 14, lineHeight: 21, marginTop: 6, marginBottom: 22 },
+  summary: { backgroundColor: "#1769E0", padding: 22, borderRadius: 22, marginBottom: 26, shadowColor: "#1769E0", shadowOpacity: 0.18, shadowRadius: 14, shadowOffset: { width: 0, height: 8 }, elevation: 4 },
+  summaryLabel: { color: "#DCEBFF", fontSize: 13, fontWeight: "500" },
+  summaryNumber: { color: "#FFFFFF", fontSize: 34, fontWeight: "800", marginTop: 5, marginBottom: 5 },
+  sectionTitle: { fontSize: 19, fontWeight: "800", color: "#102A43", marginBottom: 12, marginTop: 8, letterSpacing: -0.3 },
+  card: { backgroundColor: "#FFFFFF", padding: 17, borderRadius: 18, marginBottom: 13, borderWidth: 1, borderColor: "#EAF0F6", shadowColor: "#16324F", shadowOpacity: 0.04, shadowRadius: 10, shadowOffset: { width: 0, height: 4 }, elevation: 2 },
+  itemName: { fontSize: 17, fontWeight: "700", color: "#183B56" },
+  quantity: { color: "#718096", fontSize: 13, marginTop: 6, marginBottom: 10 },
+  button: { backgroundColor: "#1769E0", paddingVertical: 13, paddingHorizontal: 16, borderRadius: 13, alignItems: "center", marginTop: 10 },
+  buttonText: { color: "#FFFFFF", fontWeight: "700", fontSize: 14 },
+  secondaryButton: { backgroundColor: "#EAF1FA", paddingVertical: 13, paddingHorizontal: 16, borderRadius: 13, alignItems: "center", marginTop: 10 },
+  secondaryButtonText: { color: "#24527A", fontWeight: "700", fontSize: 14 },
+  detailCard: { backgroundColor: "#FFFFFF", borderRadius: 20, padding: 21, marginTop: 14, borderWidth: 1, borderColor: "#EAF0F6" },
 });
